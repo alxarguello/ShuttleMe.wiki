@@ -1,1 +1,1 @@
-Here we will try to explain the basics behind the logic and flows that we belive are required to create a really useful tracker tool.
+Here we will try to explain the basics behind the logic and flows that we beleive are required to create a really useful tracker tool.
